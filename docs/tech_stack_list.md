@@ -9,7 +9,7 @@
 | データベース | Room | SQLiteへのアクセスを抽象化するORM |
 | データベース | SQLite | 支出データ・タグデータの永続化 |
 | ローカルデータ管理 | SharedPreferences | アプリ設定やユーザー設定の保存 |
-| カメラ | CameraX | レシート撮影 |
+| カメラ | CameraX | スマートフォンのカメラによるレシート撮影 |
 | 画像処理 | OpenCV | 傾き補正、ノイズ除去などの前処理 |
 | OCR | ML Kit Text Recognition | レシート画像から文字認識 |
 | グラフ描画 | MPAndroidChart | 円グラフによる支出分析結果の可視化 |

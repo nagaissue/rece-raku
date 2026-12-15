@@ -1,5 +1,11 @@
 # HANDOVER
 
+## 2026-12-15
+
+- 変更したファイル：README.md、docs/01_project_overview.md、docs/02_requirements.md、docs/tech_stack_list.md、HANDOVER.md
+- 内容：ターゲットを「個人ユーザ」から「開発者本人（自分専用）」に変更。レシート撮影はスマートフォンのカメラでアプリ内から行うことを明記
+- 次にやること：開発手法（設計は軽めに固めて、実装は2週間単位で繰り返す方式を提案中）と、OCR を MVP に入れるか（入れずに次の段階で入れる案を提案中）を決めて、01_project_overview.md・dev_proc.md・02_requirements.md に反映する
+
 ## 2026-12-10
 
 - 変更したファイル：README.md、HANDOVER.md
