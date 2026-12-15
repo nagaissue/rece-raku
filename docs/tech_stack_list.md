@@ -3,15 +3,16 @@
 | 設計分野 | 技術 | 用途 |
 |----------|----------|----------|
 | 開発言語 | Java | Androidアプリ本体の開発 |
+| 対応OS | Android 16 以上（minSdk 36） | 使用するスマートフォンに合わせる |
 | UI | Single Activity + Fragment + XML | 画面構成・画面表示 |
 | 画面遷移 | Navigation Component | Fragment間の画面遷移管理 |
 | アーキテクチャ | MVVM | UI・業務ロジック・データアクセスの分離 |
 | データベース | Room | SQLiteへのアクセスを抽象化するORM |
 | データベース | SQLite | 支出データ・タグデータの永続化 |
 | ローカルデータ管理 | SharedPreferences | アプリ設定やユーザー設定の保存 |
-| カメラ | CameraX | レシート撮影 |
-| 画像処理 | OpenCV | 傾き補正、ノイズ除去などの前処理 |
-| OCR | ML Kit Text Recognition | レシート画像から文字認識 |
+| カメラ | CameraX | スマートフォンのカメラによるレシート撮影 |
+| 画像処理 | OpenCV（必要になったら追加） | 傾き補正、ノイズ除去などの前処理。ML Kit だけで精度が足りない場合に導入する |
+| OCR | ML Kit Text Recognition（日本語モデル） | レシート画像から文字認識（合計金額・日付） |
 | グラフ描画 | MPAndroidChart | 円グラフによる支出分析結果の可視化 |
 | ログ管理 | Android Log（Logcat） | デバッグログ・エラーログ出力 |
 | バージョン管理 | Git | ソースコードの変更履歴管理 |
