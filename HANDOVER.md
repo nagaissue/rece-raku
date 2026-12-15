@@ -2,6 +2,9 @@
 
 ## 2026-12-15
 
+- 変更したファイル：README.md、HANDOVER.md
+- 内容：「主な技術」の表で「撮影・OCR」の行が長く、表の下に空欄ができていたため、「撮影」「OCR」「画像処理」の3行に分けた
+
 - 変更したファイル：README.md、docs/project_overview.md、HANDOVER.md
 - 内容：アプリ名を rece-raku に決定。ホーム画面での表示名は「レシラク」、パッケージ名は io.github.nagaissue.receraku。README.md の見出しを「rece-raku（レシラク）」に変更し、アプリ名とパッケージ名を追記。project_overview.md のアプリ名を記入
 - 次にやること：ユーザーが GitHub のリポジトリ名を apk-app-dev から rece-raku に変更する。変更後、手元の git remote の URL を新しい名前に直す。基本設計の残り（システム構成図、ER図）

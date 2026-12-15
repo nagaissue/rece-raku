@@ -47,7 +47,9 @@
 | UI | Single Activity + Fragment + XML、Navigation Component |
 | アーキテクチャ | MVVM |
 | データ保存 | Room（SQLite）、SharedPreferences |
-| 撮影・OCR | CameraX、ML Kit Text Recognition、OpenCV（画像の前処理。必要になったら追加） |
+| 撮影 | CameraX |
+| OCR | ML Kit Text Recognition |
+| 画像処理 | OpenCV（必要になったら追加） |
 | グラフ | MPAndroidChart |
 | 開発環境 | Android Studio、Gradle |
 
