@@ -2,6 +2,9 @@
 
 ## 2026-12-15
 
+- 変更したファイル：docs/01_project_overview.md → docs/project_overview.md、docs/02_requirements.md → docs/requirements.md（ファイル名の変更はユーザーが実施）、README.md、HANDOVER.md
+- 内容：docs のファイル名から番号を外した変更に合わせて、README.md のドキュメント一覧のリンクを新しいファイル名に修正
+
 - 変更したファイル：docs/dev_proc.md、docs/01_project_overview.md、docs/02_requirements.md、docs/tech_stack_list.md、README.md、HANDOVER.md
 - 内容：開発方式をハイブリッドに確定（企画〜基本設計は最初に1回、詳細設計〜結合試験は2週間ごとに繰り返す。試験仕様書は記録のために作成）。OCR を MVP に入れ、読み取る項目は合計金額と日付に決定。OpenCV は必要になったら追加する扱いに変更。要件定義に MVP の範囲を追加
 - 次にやること：非機能要件の記入、画面遷移図への支出詳細画面・OCRの流れ（撮影 → 確認・修正 → 保存）の追加、DBテーブルの項目定義（金額は整数で持つ）

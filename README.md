@@ -50,8 +50,8 @@
 
 | ドキュメント | 内容 |
 |---|---|
-| [アプリ概要](docs/01_project_overview.md) | 目的・ターゲット・特徴 |
-| [要件定義](docs/02_requirements.md) | 機能要件・非機能要件 |
+| [アプリ概要](docs/project_overview.md) | 目的・ターゲット・特徴 |
+| [要件定義](docs/requirements.md) | 機能要件・非機能要件 |
 | [画面一覧](docs/screen_list.md) | 画面の一覧 |
 | [画面遷移図](docs/screen_transition.md) | 画面間の移動 |
 | [DBテーブル一覧](docs/db_table_list.md) | テーブルと用途 |
