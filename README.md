@@ -9,14 +9,14 @@
 | 目的 | レシートOCRを利用した支出管理 |
 | ターゲット | 開発者本人（自分専用。一般への配布は予定しない） |
 | 対応OS | Android |
-| 開発方式 | ハイブリッド（ウォーターフォール＆アジャイル） |
+| 開発方式 | ハイブリッド（設計は最初に1回で決め、実装と試験は2週間ごとに繰り返す） |
 | 状況 | 設計中（ソースコードは未作成） |
 
 ## 主な機能
 
 | 機能 | 内容 |
 |---|---|
-| レシート読み取り | レシートをスマートフォンのカメラで撮影し、OCRで文字を読み取る |
+| レシート読み取り | レシートをスマートフォンのカメラで撮影し、OCRで合計金額と日付を読み取る |
 | 支出管理 | 支出の登録・編集・削除 |
 | タグ | タグの登録・編集・削除。支出にタグを付けて分類する |
 | 分析 | 週別・月別・年別の支出を円グラフで表示する |
@@ -40,7 +40,7 @@
 | UI | Single Activity + Fragment + XML、Navigation Component |
 | アーキテクチャ | MVVM |
 | データ保存 | Room（SQLite）、SharedPreferences |
-| 撮影・OCR | CameraX、OpenCV（画像の前処理）、ML Kit Text Recognition |
+| 撮影・OCR | CameraX、ML Kit Text Recognition、OpenCV（画像の前処理。必要になったら追加） |
 | グラフ | MPAndroidChart |
 | 開発環境 | Android Studio、Gradle |
 
