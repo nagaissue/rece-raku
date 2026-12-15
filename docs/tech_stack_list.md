@@ -3,6 +3,7 @@
 | 設計分野 | 技術 | 用途 |
 |----------|----------|----------|
 | 開発言語 | Java | Androidアプリ本体の開発 |
+| 対応OS | Android 16 以上（minSdk 36） | 使用するスマートフォンに合わせる |
 | UI | Single Activity + Fragment + XML | 画面構成・画面表示 |
 | 画面遷移 | Navigation Component | Fragment間の画面遷移管理 |
 | アーキテクチャ | MVVM | UI・業務ロジック・データアクセスの分離 |

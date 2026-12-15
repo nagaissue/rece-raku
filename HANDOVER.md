@@ -2,6 +2,18 @@
 
 ## 2026-12-15
 
+- 変更したファイル：docs/requirements.md、docs/db_table_list.md、docs/screen_list.md、docs/screen_transition.md、docs/tech_stack_list.md、README.md、HANDOVER.md
+- 内容：支払い方法は初期セット（現金・QRコード決済）を用意し、支払い方法管理画面（設定画面から移動）で追加・編集・削除できるようにした。使用中のカテゴリを削除したら支出を「その他」に移し、「その他」は削除不可。使用中の支払い方法を削除したら未設定に戻す。使用端末が Android 16 であることを確認済みとして記載し、tech_stack_list.md に minSdk 36 を追加
+- 次にやること：テーブル定義書は詳細設計（2週間ごとの繰り返し）の中で作る。アプリ名の決定
+
+- 変更したファイル：docs/requirements.md、docs/db_table_list.md、docs/screen_list.md、docs/screen_transition.md、README.md、HANDOVER.md
+- 内容：残りの未決事項の決定を反映。カテゴリは初期セット（食費・日用品・交通費・その他）を用意し、カテゴリ管理画面（設定画面から移動）で追加・編集・削除できる。支出の項目は金額・日付・カテゴリ（必須）と支払い方法・タグ・メモ・レシート画像（任意）で、店名は記録しない（payment_methods テーブルを追加）。対応OSは Android 16 以上（minSdk 36）。カメラの許可がないときは説明と設定画面へのボタンを出し、手入力で続けられる。レシート画像は長辺1600px程度の JPEG に縮小して保存し、自動バックアップには含めない。グラフは MPAndroidChart を使い続ける
+- 次にやること：支払い方法の一覧を固定にするか、追加・編集できるようにするかの決定。DBテーブルの項目定義（テーブル定義書）。tech_stack_list.md への minSdk の記載
+
+- 変更したファイル：docs/requirements.md、docs/project_overview.md、docs/db_table_list.md、docs/screen_list.md、docs/screen_transition.md、README.md、HANDOVER.md
+- 内容：未決事項の決定を反映。収入と予算は扱わない（支出だけ）。支出ごとにカテゴリを必ず1つ選び、円グラフはカテゴリ別に集計する（categories テーブルを追加）。集計期間は週が日曜始まり、月が1日始まり。撮影は支出登録画面のボタンから始め、レシート画像は支出ごとに保存する。バックアップは Android の自動バックアップを使う。画面遷移図にレシート撮影画面と支出詳細画面を追加し、画面一覧にレシート撮影画面を追加。技術スタック（Java + XML）と GEMINI.md は現状のまま残す
+- 次にやること：カテゴリの初期セットと、追加・編集できるようにするかの決定。非機能要件の残り（対応OSのバージョン、カメラ権限の扱い、画像の保存容量）。DBテーブルの項目定義（金額は整数で持つ）。グラフライブラリ（MPAndroidChart は更新が止まっている）を使い続けるかの確認
+
 - 変更したファイル：docs/01_project_overview.md → docs/project_overview.md、docs/02_requirements.md → docs/requirements.md（ファイル名の変更はユーザーが実施）、README.md、HANDOVER.md
 - 内容：docs のファイル名から番号を外した変更に合わせて、README.md のドキュメント一覧のリンクを新しいファイル名に修正
 
