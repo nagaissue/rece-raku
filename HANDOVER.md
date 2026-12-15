@@ -2,6 +2,10 @@
 
 ## 2026-12-15
 
+- 変更したファイル：README.md、docs/project_overview.md、HANDOVER.md
+- 内容：アプリ名を rece-raku に決定。ホーム画面での表示名は「レシラク」、パッケージ名は io.github.nagaissue.receraku。README.md の見出しを「rece-raku（レシラク）」に変更し、アプリ名とパッケージ名を追記。project_overview.md のアプリ名を記入
+- 次にやること：ユーザーが GitHub のリポジトリ名を apk-app-dev から rece-raku に変更する。変更後、手元の git remote の URL を新しい名前に直す。基本設計の残り（システム構成図、ER図）
+
 - 変更したファイル：docs/requirements.md、docs/db_table_list.md、docs/screen_list.md、docs/screen_transition.md、docs/tech_stack_list.md、README.md、HANDOVER.md
 - 内容：支払い方法は初期セット（現金・QRコード決済）を用意し、支払い方法管理画面（設定画面から移動）で追加・編集・削除できるようにした。使用中のカテゴリを削除したら支出を「その他」に移し、「その他」は削除不可。使用中の支払い方法を削除したら未設定に戻す。使用端末が Android 16 であることを確認済みとして記載し、tech_stack_list.md に minSdk 36 を追加
 - 次にやること：テーブル定義書は詳細設計（2週間ごとの繰り返し）の中で作る。アプリ名の決定
