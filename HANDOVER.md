@@ -1,5 +1,11 @@
 # HANDOVER
 
+## 2026-12-23
+
+- 変更したファイル：docs/screen_list.md → docs/screen_design.md、docs/screen_transition.md（削除）、README.md、ToDo.md、HANDOVER.md
+- 内容：画面一覧と画面遷移図を1つのファイル docs/screen_design.md（画面設計）にまとめた。画面遷移図に見出しと短い説明を付けた。README.md のドキュメント一覧を1行にまとめた
+- 次にやること：画面一覧に各画面の役割と表示内容を書き足す
+
 ## 2026-12-22
 
 - 変更したファイル：docs/dev_proc.md、docs/project_overview.md、README.md、ToDo.md、HANDOVER.md

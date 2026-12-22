@@ -20,8 +20,8 @@
 
 - [ ] システム構成図を作る（Fragment・ViewModel・Repository・Room・CameraX・ML Kit の関係）。
 - [ ] ER図を作る（expenses・categories・payment_methods・tags・expense_tags の関係）。
-- [ ] 画面一覧に、各画面の役割と表示する内容を書き足す。
-- [ ] 画面遷移図に見出しと説明を付ける（今は Mermaid の図だけ）。
+- [ ] 画面一覧（[screen_design.md](docs/screen_design.md)）に、各画面の役割と表示する内容を書き足す。
+- [x] ~~画面遷移図に見出しと説明を付ける（今は Mermaid の図だけ）。~~
 
 ## 未決事項
 
