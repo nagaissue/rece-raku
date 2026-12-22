@@ -1,5 +1,11 @@
 # HANDOVER
 
+## 2026-12-22
+
+- 変更したファイル：docs/dev_proc.md、docs/project_overview.md、README.md、ToDo.md、HANDOVER.md
+- 内容：繰り返しの期間（2週間）はまだ決めていなかったため、設計書から「2週間」を外し「繰り返す（1回の期間は未定）」に直した。ToDo.md の未決事項に「繰り返しの期間」を加えた
+- 次にやること：繰り返しの期間を決める
+
 ## 2026-12-16
 
 - 変更したファイル：docs/requirements.md、docs/screen_list.md、docs/screen_transition.md、docs/dev_proc.md、docs/tech_stack_list.md、README.md、ToDo.md、HANDOVER.md
