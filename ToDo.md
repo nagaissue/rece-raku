@@ -61,5 +61,5 @@
 
 ## 文書の整理
 
-- [ ] [tech_stack_list.md](docs/tech_stack_list.md) の SQLite の用途「支出データ・タグデータの永続化」に、カテゴリと支払い方法を加える。
-- [ ] README.md のドキュメント一覧に ToDo.md を加える。
+- [x] ~~[tech_stack_list.md](docs/tech_stack_list.md) の SQLite の用途「支出データ・タグデータの永続化」に、カテゴリと支払い方法を加える。~~
+- [x] ~~README.md のドキュメント一覧に ToDo.md を加える。~~
