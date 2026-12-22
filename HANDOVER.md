@@ -2,6 +2,10 @@
 
 ## 2026-12-23
 
+- 変更したファイル：.gitignore（新規）、ToDo.md、HANDOVER.md
+- 内容：Android Studio・Gradle の生成物、local.properties、署名の鍵などを除く .gitignore を用意した
+- 次にやること：Android Studio でプロジェクトを作る
+
 - 変更したファイル：docs/system_architecture.md（新規）、README.md、ToDo.md、HANDOVER.md
 - 内容：システム構成図を Mermaid で作成（Fragment・ViewModel・Repository・Room・CameraX・ML Kit・MPAndroidChart・自動バックアップの関係と各要素の役割）。README.md のドキュメント一覧に追加
 - 次にやること：ER図

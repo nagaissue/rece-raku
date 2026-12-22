@@ -45,7 +45,7 @@
 ## 開発の準備
 
 - [ ] Android Studio でプロジェクトを作る（パッケージ名 io.github.nagaissue.receraku、minSdk 36、Java）。
-- [ ] .gitignore を用意する（Android Studio・Gradle の生成物を除く）。
+- [x] ~~.gitignore を用意する（Android Studio・Gradle の生成物を除く）。~~
 - [x] ~~1回目で作る機能を決める（例：手入力での支出登録・一覧表示から始める）。~~
 
 ## 詳細設計（繰り返す）
