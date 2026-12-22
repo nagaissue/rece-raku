@@ -8,7 +8,7 @@
 |---|---|
 | 企画 | アプリ概要書（[project_overview.md](docs/project_overview.md)）は作成済み。企画書は作らないことにした |
 | 要件定義 | 機能要件・非機能要件・MVP の範囲を決定済み（[requirements.md](docs/requirements.md)） |
-| 基本設計 | 画面一覧・画面遷移図・DBテーブル一覧・技術スタック一覧は作成済み。システム構成図・ER図は未作成 |
+| 基本設計 | 画面一覧・画面遷移図・DBテーブル一覧・技術スタック一覧・システム構成図は作成済み。ER図は未作成 |
 | 詳細設計以降 | 未着手（ソースコードは未作成） |
 
 ## 企画
@@ -18,10 +18,10 @@
 
 ## 基本設計
 
-- [ ] システム構成図を作る（Fragment・ViewModel・Repository・Room・CameraX・ML Kit の関係）。
+- [x] ~~システム構成図を作る（Fragment・ViewModel・Repository・Room・CameraX・ML Kit の関係）。~~
 - [ ] ER図を作る（expenses・categories・payment_methods・tags・expense_tags の関係）。
-- [ ] 画面一覧に、各画面の役割と表示する内容を書き足す。
-- [ ] 画面遷移図に見出しと説明を付ける（今は Mermaid の図だけ）。
+- [ ] 画面一覧（[screen_design.md](docs/screen_design.md)）に、各画面の役割と表示する内容を書き足す。
+- [x] ~~画面遷移図に見出しと説明を付ける（今は Mermaid の図だけ）。~~
 
 ## 未決事項
 
@@ -40,12 +40,12 @@
 | ~~試験の方法~~ | ~~単体試験に JUnit を使うか、結合試験を手動で行うか~~ |
 | カレンダーの金額表示 | 升目が狭いため、日ごとの合計金額をどう縮めて書くか（「1.2万」のようにする など） |
 | 日別支出一覧からの登録 | 日別支出一覧から支出登録画面を開けるようにするか。開く場合、その日の日付を初期値に入れるか |
-| 繰り返しの期間 | 詳細設計から結合試験までの1回を、どれくらいの期間にするか |
+| ~~繰り返しの期間~~ | ~~詳細設計から結合試験までの1回を、どれくらいの期間にするか~~ |
 
 ## 開発の準備
 
 - [ ] Android Studio でプロジェクトを作る（パッケージ名 io.github.nagaissue.receraku、minSdk 36、Java）。
-- [ ] .gitignore を用意する（Android Studio・Gradle の生成物を除く）。
+- [x] ~~.gitignore を用意する（Android Studio・Gradle の生成物を除く）。~~
 - [x] ~~1回目で作る機能を決める（例：手入力での支出登録・一覧表示から始める）。~~
 
 ## 詳細設計（繰り返す）
@@ -53,7 +53,13 @@
 - [ ] テーブル定義書を作る（各テーブルの列・型・必須・初期値。金額は整数で持つ）。
 - [ ] その回で作る機能のクラス図・シーケンス図を作る。
 
+## バックログ
+
+各回で自分で使って見つけた不便な点や改善点を書く。次の回以降に作るものを決めるときに見直す（[dev_proc.md](docs/dev_proc.md) を参照）。
+
+（まだない）
+
 ## 文書の整理
 
-- [ ] [tech_stack_list.md](docs/tech_stack_list.md) の SQLite の用途「支出データ・タグデータの永続化」に、カテゴリと支払い方法を加える。
-- [ ] README.md のドキュメント一覧に ToDo.md を加える。
+- [x] ~~[tech_stack_list.md](docs/tech_stack_list.md) の SQLite の用途「支出データ・タグデータの永続化」に、カテゴリと支払い方法を加える。~~
+- [x] ~~README.md のドキュメント一覧に ToDo.md を加える。~~

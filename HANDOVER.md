@@ -1,5 +1,26 @@
 # HANDOVER
 
+## 2026-12-23
+
+- 変更したファイル：.gitignore（新規）、ToDo.md、HANDOVER.md
+- 内容：Android Studio・Gradle の生成物、local.properties、署名の鍵などを除く .gitignore を用意した
+- 次にやること：Android Studio でプロジェクトを作る
+
+- 変更したファイル：docs/system_architecture.md（新規）、README.md、ToDo.md、HANDOVER.md
+- 内容：システム構成図を Mermaid で作成（Fragment・ViewModel・Repository・Room・CameraX・ML Kit・MPAndroidChart・自動バックアップの関係と各要素の役割）。README.md のドキュメント一覧に追加
+- 次にやること：ER図
+
+- 変更したファイル：docs/tech_stack_list.md、README.md、ToDo.md、HANDOVER.md
+- 内容：tech_stack_list.md の SQLite の用途にカテゴリと支払い方法を加えた。README.md のドキュメント一覧に ToDo.md を加えた
+
+- 変更したファイル：docs/dev_proc.md、docs/project_overview.md、docs/requirements.md、README.md、ToDo.md、HANDOVER.md
+- 内容：開発方式をハイブリッド（ウォーターフォール＆アジャイル）から「MVP を取り入れたアジャイル開発」に変更。ウォーターフォールの記述を外し、要件定義・基本設計の文書は最初に一通り作って各回で必要に応じて更新する、システム試験とリリースは MVP の機能がそろったときに行う、とした。繰り返しの期間は決めず、その回の機能ができたら次に進む。MVP の範囲にホーム画面（月カレンダー・日別支出一覧）と分析（統計画面の円グラフ）を加え、繰り返しの計画に2〜4回目の予定（管理画面とタグ → 撮影と OCR → 統計画面）を加えた。自分で使って見つけた改善点を書く「バックログ」の節を ToDo.md に作った
+- 次にやること：各回の完了条件を決めるか検討する
+
+- 変更したファイル：docs/screen_list.md → docs/screen_design.md、docs/screen_transition.md（削除）、README.md、ToDo.md、HANDOVER.md
+- 内容：画面一覧と画面遷移図を1つのファイル docs/screen_design.md（画面設計）にまとめた。画面遷移図に見出しと短い説明を付けた。README.md のドキュメント一覧を1行にまとめた
+- 次にやること：画面一覧に各画面の役割と表示内容を書き足す
+
 ## 2026-12-22
 
 - 変更したファイル：docs/dev_proc.md、docs/project_overview.md、README.md、ToDo.md、HANDOVER.md
