@@ -8,7 +8,7 @@
 |---|---|
 | 企画 | アプリ概要書（[project_overview.md](docs/project_overview.md)）は作成済み。企画書は作らないことにした |
 | 要件定義 | 機能要件・非機能要件・MVP の範囲を決定済み（[requirements.md](docs/requirements.md)） |
-| 基本設計 | 画面一覧・画面遷移図・DBテーブル一覧・技術スタック一覧は作成済み。システム構成図・ER図は未作成 |
+| 基本設計 | 画面一覧・画面遷移図・DBテーブル一覧・技術スタック一覧・システム構成図は作成済み。ER図は未作成 |
 | 詳細設計以降 | 未着手（ソースコードは未作成） |
 
 ## 企画
@@ -18,7 +18,7 @@
 
 ## 基本設計
 
-- [ ] システム構成図を作る（Fragment・ViewModel・Repository・Room・CameraX・ML Kit の関係）。
+- [x] ~~システム構成図を作る（Fragment・ViewModel・Repository・Room・CameraX・ML Kit の関係）。~~
 - [ ] ER図を作る（expenses・categories・payment_methods・tags・expense_tags の関係）。
 - [ ] 画面一覧（[screen_design.md](docs/screen_design.md)）に、各画面の役割と表示する内容を書き足す。
 - [x] ~~画面遷移図に見出しと説明を付ける（今は Mermaid の図だけ）。~~

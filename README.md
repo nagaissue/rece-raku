@@ -64,6 +64,7 @@
 | [アプリ概要](docs/project_overview.md) | 目的・ターゲット・特徴 |
 | [要件定義](docs/requirements.md) | 機能要件・非機能要件 |
 | [画面設計](docs/screen_design.md) | 画面の一覧と画面遷移図 |
+| [システム構成図](docs/system_architecture.md) | 画面・ViewModel・データ・撮影と OCR の関係 |
 | [DBテーブル一覧](docs/db_table_list.md) | テーブルと用途 |
 | [技術スタック一覧](docs/tech_stack_list.md) | 使用する技術と用途 |
 | [開発工程](docs/dev_proc.md) | 工程と主な成果物・試験の方法・繰り返しの計画 |

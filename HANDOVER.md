@@ -2,6 +2,10 @@
 
 ## 2026-12-23
 
+- 変更したファイル：docs/system_architecture.md（新規）、README.md、ToDo.md、HANDOVER.md
+- 内容：システム構成図を Mermaid で作成（Fragment・ViewModel・Repository・Room・CameraX・ML Kit・MPAndroidChart・自動バックアップの関係と各要素の役割）。README.md のドキュメント一覧に追加
+- 次にやること：ER図
+
 - 変更したファイル：docs/tech_stack_list.md、README.md、ToDo.md、HANDOVER.md
 - 内容：tech_stack_list.md の SQLite の用途にカテゴリと支払い方法を加えた。README.md のドキュメント一覧に ToDo.md を加えた
 
