@@ -32,7 +32,7 @@
 - ホーム画面（月のカレンダーを表示）
 - 日別支出一覧画面（カレンダーの日付から移動）
 - 支出登録画面
-- レシート撮影画面
+- レシート撮影画面（ML Kit Document Scanner の画面を呼び出す）
 - 支出詳細画面
 - 統計画面
 - 設定画面
@@ -48,8 +48,8 @@
 | UI | Single Activity + Fragment + XML、Navigation Component |
 | アーキテクチャ | MVVM |
 | データ保存 | Room（SQLite）、SharedPreferences |
-| 撮影 | CameraX |
-| OCR | ML Kit Text Recognition |
+| 撮影 | ML Kit Document Scanner |
+| OCR | ML Kit Text Recognition、学習モデル（VoTT と Roboflow で作成。MVP の後、必要になったら追加） |
 | 画像処理 | OpenCV（必要になったら追加） |
 | グラフ | MPAndroidChart |
 | 開発環境 | Android Studio、Gradle |
@@ -65,6 +65,8 @@
 | [要件定義](docs/requirements.md) | 機能要件・非機能要件 |
 | [画面設計](docs/screen_design.md) | 画面の一覧と画面遷移図 |
 | [システム構成図](docs/system_architecture.md) | 画面・ViewModel・データ・撮影と OCR の関係 |
+| [撮影の方法の比較](docs/capture_method.md) | CameraX と Document Scanner の違いと、Document Scanner に決めた理由 |
+| [OCR の学習モデル](docs/ocr_model.md) | ML Kit との線引き、学習モデルの作り方とアプリへの組み込み方 |
 | [DBテーブル一覧](docs/db_table_list.md) | テーブルと用途 |
 | [技術スタック一覧](docs/tech_stack_list.md) | 使用する技術と用途 |
 | [開発工程](docs/dev_proc.md) | 工程と主な成果物・試験の方法・繰り返しの計画 |

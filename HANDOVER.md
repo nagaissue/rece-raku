@@ -1,5 +1,23 @@
 # HANDOVER
 
+## 2026-12-25
+
+- 変更したファイル：docs/capture_method.md、docs/requirements.md、docs/screen_design.md、docs/system_architecture.md、docs/tech_stack_list.md、docs/ocr_model.md、README.md、ToDo.md、HANDOVER.md
+- 内容：撮影の方法を CameraX から ML Kit の Document Scanner に決定し、各文書に反映。アプリではカメラの許可を求めず、撮影画面を開けないときは手入力にする。OpenCV は Document Scanner の補正だけで足りない場合に追加する。ToDo.md の「撮影の方法」に取り消し線を引き、「Document Scanner の設定」「Room の版の確認」「実機での撮影の確認」を加えた
+- 次にやること：Room の版を確かめ、Android Studio でプロジェクトを作る
+
+- 変更したファイル：docs/capture_method.md（新規）、docs/ocr_model.md、docs/requirements.md、docs/tech_stack_list.md、README.md、ToDo.md、HANDOVER.md
+- 内容：CameraX と ML Kit の Document Scanner の違いを docs/capture_method.md にまとめた（おすすめは Document Scanner。決定はまだ）。外部の資料をもとにしている capture_method.md・ocr_model.md・requirements.md・tech_stack_list.md に「参考文献」を加えた
+- 次にやること：撮影の方法を決め、Document Scanner にする場合は capture_method.md に挙げた文書を直す
+
+- 変更したファイル：docs/ocr_model.md、docs/dev_proc.md、docs/requirements.md、docs/system_architecture.md、docs/tech_stack_list.md、README.md、ToDo.md、HANDOVER.md
+- 内容：ML Kit と学習モデルの線引きを docs/ocr_model.md に追加（ML Kit は紙や文字の位置と内容まで、どれが合計金額・日付かの判断はルール、足りない場合に学習モデル）。5回目を「必ず加える」から「欄の選び間違いが多い場合に加える」に変更し、3回目から失敗を2種類に分けて記録することにした。未決事項に「撮影の方法」（CameraX か ML Kit の Document Scanner か）と「学習モデルを加える目安」を加えた
+- 次にやること：3回目の設計で撮影の方法を決める
+
+- 変更したファイル：docs/ocr_model.md（新規）、docs/requirements.md、docs/dev_proc.md、docs/system_architecture.md、docs/tech_stack_list.md、README.md、ToDo.md、HANDOVER.md
+- 内容：OCR に学習モデルを組み込む方針を反映。学習モデルは合計金額と日付の欄の検出だけを担当し、文字は ML Kit で読む。枠付けは VoTT、学習は Roboflow で行い、モデルはアプリに組み込んで端末の中で動かす。3回目の OCR は ML Kit だけで作り、学習モデルは MVP の後の5回目で加える。作り方を docs/ocr_model.md にまとめ、未決事項と準備の作業を ToDo.md に加えた
+- 次にやること：ToDo.md に加えた学習モデルの未決事項を決める。少ない枚数で、枠付けから Android での動作までを試す
+
 ## 2026-12-23
 
 - 変更したファイル：.gitignore（新規）、ToDo.md、HANDOVER.md
