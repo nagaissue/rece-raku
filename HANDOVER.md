@@ -2,6 +2,10 @@
 
 ## 2026-12-25
 
+- 変更したファイル：docs/prior_apps.md（新規）、README.md、HANDOVER.md
+- 内容：国内の家計簿アプリ6つ（Zaim、マネーフォワード ME、Dr.Wallet、レシーカ、レシートスキャン、おカネレコ）の調査結果を docs/prior_apps.md にまとめた。README.md のドキュメント一覧に追加
+- 次にやること：prior_apps.md の「rece-raku への反映案」を採用するか決める
+
 - 変更したファイル：docs/capture_method.md、docs/requirements.md、docs/screen_design.md、docs/system_architecture.md、docs/tech_stack_list.md、docs/ocr_model.md、README.md、ToDo.md、HANDOVER.md
 - 内容：撮影の方法を CameraX から ML Kit の Document Scanner に決定し、各文書に反映。アプリではカメラの許可を求めず、撮影画面を開けないときは手入力にする。OpenCV は Document Scanner の補正だけで足りない場合に追加する。ToDo.md の「撮影の方法」に取り消し線を引き、「Document Scanner の設定」「Room の版の確認」「実機での撮影の確認」を加えた
 - 次にやること：Room の版を確かめ、Android Studio でプロジェクトを作る

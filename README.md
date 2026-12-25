@@ -62,6 +62,7 @@
 |---|---|
 | [ToDo](ToDo.md) | 工程ごとの状況・未決事項・やること |
 | [アプリ概要](docs/project_overview.md) | 目的・ターゲット・特徴 |
+| [先行事例の調査](docs/prior_apps.md) | 国内の家計簿アプリの比較と、rece-raku への反映案 |
 | [要件定義](docs/requirements.md) | 機能要件・非機能要件 |
 | [画面設計](docs/screen_design.md) | 画面の一覧と画面遷移図 |
 | [システム構成図](docs/system_architecture.md) | 画面・ViewModel・データ・撮影と OCR の関係 |
